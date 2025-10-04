@@ -1,0 +1,1180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NATOFares - Exclusive Travel Discounts for NATO Members</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background-color: #ffffff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        /* Header Styles */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0033A0;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 2rem;
+            height: 2rem;
+            background: linear-gradient(135deg, #0033A0, #dc2626);
+            border-radius: 0.375rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .nav-link {
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #0033A0;
+        }
+        
+        .language-switcher {
+            position: relative;
+        }
+        
+        .language-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: #f9fafb;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .language-btn:hover {
+            background: #f3f4f6;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #374151;
+        }
+        
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            background-image: url('https://readdy.ai/api/search-image?query=NATO%20military%20aircraft%20formation%20flying%20over%20European%20landscape%20with%20alliance%20flags%20and%20blue%20sky%2C%20professional%20military%20aviation%20photography%2C%20modern%20jets%20in%20formation%2C%20NATO%20emblem%20visible%2C%20inspiring%20and%20powerful%20composition&width=1920&height=1080&seq=hero001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(0, 51, 160, 0.8), rgba(0, 0, 0, 0.4));
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 0 2rem;
+        }
+        
+        .nato-emblem {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 2rem;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #0033A0;
+        }
+        
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .flag-row {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .flag-item {
+            width: 40px;
+            height: 30px;
+            border-radius: 0.25rem;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .cta-btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #0033A0;
+            color: white;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            font-size: 1.125rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 51, 160, 0.3);
+        }
+        
+        .cta-btn:hover {
+            background: #002a87;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 51, 160, 0.4);
+        }
+        
+        /* Section Styles */
+        .section {
+            padding: 5rem 0;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #1f2937;
+        }
+        
+        .section-subtitle {
+            font-size: 1.125rem;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #6b7280;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* About Section */
+        .about {
+            background: #f9fafb;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .about-image {
+            width: 100%;
+            height: 400px;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .about-text h3 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #0033A0;
+        }
+        
+        .about-text p {
+            margin-bottom: 1.5rem;
+            color: #4b5563;
+            line-height: 1.7;
+        }
+        
+        .timeline {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .timeline-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1rem;
+            background: white;
+            border-radius: 0.5rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Benefits Section */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #0033A0, #dc2626);
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 51, 160, 0.15);
+            border-color: #0033A0;
+        }
+        
+        .benefit-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #0033A0, #3b82f6);
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .benefit-card h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        
+        .benefit-card p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+        
+        /* Map Section */
+        .map-section {
+            background: #f9fafb;
+            text-align: center;
+        }
+        
+        .map-container {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            background-image: url('https://readdy.ai/api/search-image?query=NATO%20member%20countries%20map%20of%20Europe%20and%20North%20America%20with%20flag%20pins%20marking%20each%20country%20location%2C%20political%20map%20style%2C%20clean%20and%20professional%20cartography%2C%20blue%20and%20white%20color%20scheme&width=1200&height=600&seq=map001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            border-radius: 1rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .countries-carousel {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding: 1rem 0;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        
+        .countries-carousel::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .country-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            min-width: 100px;
+            padding: 1rem;
+            background: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .country-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .country-flag {
+            width: 50px;
+            height: 38px;
+            border-radius: 0.25rem;
+            overflow: hidden;
+        }
+        
+        .country-name {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #374151;
+        }
+        
+        /* Language Section */
+        .language-section {
+            text-align: center;
+        }
+        
+        .language-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .language-option {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: white;
+            border: 2px solid #e5e7eb;
+            border-radius: 0.75rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .language-option:hover {
+            border-color: #0033A0;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 51, 160, 0.1);
+        }
+        
+        .language-flag {
+            width: 60px;
+            height: 45px;
+            border-radius: 0.375rem;
+            overflow: hidden;
+        }
+        
+        .language-name {
+            font-weight: 500;
+            color: #374151;
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            background: #f9fafb;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 4rem;
+            color: #0033A0;
+            font-weight: 700;
+        }
+        
+        .testimonial-content {
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            color: #4b5563;
+            line-height: 1.6;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        
+        .author-info h4 {
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .author-info p {
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+        
+        .partners-section {
+            text-align: center;
+            margin-top: 4rem;
+        }
+        
+        .partners-carousel {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            opacity: 0.7;
+        }
+        
+        .partner-logo {
+            height: 40px;
+            filter: grayscale(100%);
+            transition: filter 0.3s ease;
+        }
+        
+        .partner-logo:hover {
+            filter: grayscale(0%);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            position: relative;
+            padding: 6rem 0;
+            background-image: url('https://readdy.ai/api/search-image?query=NATO%20summit%20meeting%20with%20alliance%20leaders%20shaking%20hands%20and%20flags%20in%20background%2C%20professional%20diplomatic%20photography%2C%20international%20cooperation%20and%20unity%20theme%2C%20formal%20setting&width=1920&height=800&seq=cta001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: white;
+        }
+        
+        .cta-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(0, 51, 160, 0.9), rgba(0, 0, 0, 0.6));
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cta-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-text {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .cta-btn-secondary {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: transparent;
+            color: white;
+            text-decoration: none;
+            border: 2px solid white;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            font-size: 1.125rem;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-btn-secondary:hover {
+            background: white;
+            color: #0033A0;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #0033A0;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: white;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .footer-flags {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+        
+        .footer-flag {
+            width: 30px;
+            height: 22px;
+            border-radius: 0.25rem;
+            overflow: hidden;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .timeline {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .cta-title {
+                font-size: 2rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .benefit-card,
+            .testimonial-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="ri-shield-star-line"></i>
+                </div>
+                NATOFares
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#benefits" class="nav-link">Discounts</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <div class="language-switcher">
+                        <button class="language-btn">
+                            <img src="https://readdy.ai/api/search-image?query=United%20States%20flag%20clean%20rectangular%20design&width=24&height=18&seq=flag-us&orientation=landscape" alt="EN" style="width: 24px; height: 18px; border-radius: 2px;">
+                            EN
+                            <i class="ri-arrow-down-s-line"></i>
+                        </button>
+                    </div>
+                </li>
+            </ul>
+            
+            <button class="mobile-menu-btn">
+                <i class="ri-menu-line"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="nato-emblem">
+                <i class="ri-shield-star-fill"></i>
+            </div>
+            
+            <h1 class="hero-title">Welcome to NATOFares</h1>
+            <p class="hero-subtitle">Exclusive travel discounts for NATO alliance members across all 31 countries. Expanding our trusted service from Militaryfares.com since 2002.</p>
+            
+            <div class="flag-row">
+                <img src="https://readdy.ai/api/search-image?query=United%20States%20flag%20clean%20rectangular%20design&width=40&height=30&seq=hero-us&orientation=landscape" alt="USA" class="flag-item">
+                <img src="https://readdy.ai/api/search-image?query=United%20Kingdom%20flag%20clean%20rectangular%20design&width=40&height=30&seq=hero-uk&orientation=landscape" alt="UK" class="flag-item">
+                <img src="https://readdy.ai/api/search-image?query=Germany%20flag%20clean%20rectangular%20design&width=40&height=30&seq=hero-de&orientation=landscape" alt="Germany" class="flag-item">
+                <img src="https://readdy.ai/api/search-image?query=France%20flag%20clean%20rectangular%20design&width=40&height=30&seq=hero-fr&orientation=landscape" alt="France" class="flag-item">
+                <img src="https://readdy.ai/api/search-image?query=Canada%20flag%20clean%20rectangular%20design&width=40&height=30&seq=hero-ca&orientation=landscape" alt="Canada" class="flag-item">
+                <img src="https://readdy.ai/api/search-image?query=Italy%20flag%20clean%20rectangular%20design&width=40&height=30&seq=hero-it&orientation=landscape" alt="Italy" class="flag-item">
+            </div>
+            
+            <a href="#" class="cta-btn">Book Your Fare</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About NATOFares</h2>
+            <p class="section-subtitle">Building on 22 years of trusted service to U.S. military personnel, we're expanding our mission to serve all NATO alliance members with exclusive travel benefits.</p>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20NATO%20military%20personnel%20in%20uniform%20standing%20together%20with%20alliance%20flags%20in%20background%2C%20diverse%20international%20military%20cooperation%2C%20formal%20military%20setting%2C%20unity%20and%20professionalism&width=600&height=400&seq=about001&orientation=landscape" alt="NATO Personnel">
+                </div>
+                
+                <div class="about-text">
+                    <h3>From Militaryfares to NATOFares</h3>
+                    <p>Since 2002, Militaryfares.com has been the trusted partner for U.S. military travelers, providing exclusive discounts and personalized service. Now, we're proud to extend our expertise to serve all NATO alliance members.</p>
+                    <p>Our expansion into Europe represents our commitment to supporting the broader NATO community with the same dedication, security, and savings that have made us a leader in military travel services.</p>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <img src="https://readdy.ai/api/search-image?query=United%20States%20flag%20clean%20rectangular%20design&width=30&height=22&seq=timeline-us&orientation=landscape" alt="USA" style="width: 30px; height: 22px; border-radius: 2px;">
+                            <span>2002 - Militaryfares.com Launch</span>
+                        </div>
+                        <div class="timeline-item">
+                            <i class="ri-shield-star-line" style="color: #0033A0;"></i>
+                            <span>2024 - NATOFares.com Expansion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="section">
+        <div class="container">
+            <h2 class="section-title">Exclusive Benefits & Discounts</h2>
+            <p class="section-subtitle">Discover the comprehensive travel benefits available to NATO alliance members through our verified platform.</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="ri-plane-line"></i>
+                    </div>
+                    <h3>Flight Discounts</h3>
+                    <p>Up to 40% off flights with major airlines. Exclusive rates for NATO personnel on domestic and international routes across all alliance countries.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="ri-shield-check-line"></i>
+                    </div>
+                    <h3>Verified Security</h3>
+                    <p>Military-grade verification system ensures exclusive access for NATO members only. Secure booking platform with encrypted transactions.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="ri-global-line"></i>
+                    </div>
+                    <h3>Global Network</h3>
+                    <p>Access to partner airlines and services across all 31 NATO countries. Seamless travel coordination for international assignments and personal travel.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="ri-customer-service-2-line"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer service team available around the clock. Multilingual support for all NATO member countries and time zones.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="ri-hotel-line"></i>
+                    </div>
+                    <h3>Hotel Partners</h3>
+                    <p>Exclusive rates at premium hotels worldwide. Special military rates and flexible cancellation policies for deployment changes.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="ri-car-line"></i>
+                    </div>
+                    <h3>Ground Transport</h3>
+                    <p>Discounted car rentals and ground transportation services. Special rates for extended assignments and family relocations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section">
+        <div class="container">
+            <h2 class="section-title">NATO Countries Coverage</h2>
+            <p class="section-subtitle">Serving all 31 NATO alliance member countries with comprehensive travel services and local support.</p>
+            
+            <div class="map-container"></div>
+            
+            <div class="countries-carousel">
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=United%20States%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-us&orientation=landscape" alt="USA" class="country-flag">
+                    <span class="country-name">United States</span>
+                </div>
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=United%20Kingdom%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-uk&orientation=landscape" alt="UK" class="country-flag">
+                    <span class="country-name">United Kingdom</span>
+                </div>
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=Germany%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-de&orientation=landscape" alt="Germany" class="country-flag">
+                    <span class="country-name">Germany</span>
+                </div>
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=France%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-fr&orientation=landscape" alt="France" class="country-flag">
+                    <span class="country-name">France</span>
+                </div>
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=Canada%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-ca&orientation=landscape" alt="Canada" class="country-flag">
+                    <span class="country-name">Canada</span>
+                </div>
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=Italy%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-it&orientation=landscape" alt="Italy" class="country-flag">
+                    <span class="country-name">Italy</span>
+                </div>
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=Spain%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-es&orientation=landscape" alt="Spain" class="country-flag">
+                    <span class="country-name">Spain</span>
+                </div>
+                <div class="country-item">
+                    <img src="https://readdy.ai/api/search-image?query=Poland%20flag%20clean%20rectangular%20design&width=50&height=38&seq=country-pl&orientation=landscape" alt="Poland" class="country-flag">
+                    <span class="country-name">Poland</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Language Section -->
+    <section class="section language-section">
+        <div class="container">
+            <h2 class="section-title">Multilingual Support</h2>
+            <p class="section-subtitle">Access NATOFares in your preferred language with native speaker support across all NATO member countries.</p>
+            
+            <div class="language-grid">
+                <div class="language-option">
+                    <img src="https://readdy.ai/api/search-image?query=United%20States%20flag%20clean%20rectangular%20design&width=60&height=45&seq=lang-en&orientation=landscape" alt="English" class="language-flag">
+                    <span class="language-name">English</span>
+                </div>
+                <div class="language-option">
+                    <img src="https://readdy.ai/api/search-image?query=Germany%20flag%20clean%20rectangular%20design&width=60&height=45&seq=lang-de&orientation=landscape" alt="German" class="language-flag">
+                    <span class="language-name">Deutsch</span>
+                </div>
+                <div class="language-option">
+                    <img src="https://readdy.ai/api/search-image?query=France%20flag%20clean%20rectangular%20design&width=60&height=45&seq=lang-fr&orientation=landscape" alt="French" class="language-flag">
+                    <span class="language-name">Français</span>
+                </div>
+                <div class="language-option">
+                    <img src="https://readdy.ai/api/search-image?query=Spain%20flag%20clean%20rectangular%20design&width=60&height=45&seq=lang-es&orientation=landscape" alt="Spanish" class="language-flag">
+                    <span class="language-name">Español</span>
+                </div>
+                <div class="language-option">
+                    <img src="https://readdy.ai/api/search-image?query=Italy%20flag%20clean%20rectangular%20design&width=60&height=45&seq=lang-it&orientation=landscape" alt="Italian" class="language-flag">
+                    <span class="language-name">Italiano</span>
+                </div>
+                <div class="language-option">
+                    <img src="https://readdy.ai/api/search-image?query=Poland%20flag%20clean%20rectangular%20design&width=60&height=45&seq=lang-pl&orientation=landscape" alt="Polish" class="language-flag">
+                    <span class="language-name">Polski</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">Trusted by NATO Personnel</h2>
+            <p class="section-subtitle">Hear from military personnel across the alliance who trust NATOFares for their travel needs.</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-content">NATOFares made my deployment travel seamless. The verification process was quick and the savings were substantial. Highly recommend for any NATO personnel.</p>
+                    <div class="testimonial-author">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20military%20officer%20portrait%20in%20uniform%2C%20confident%20and%20trustworthy%20appearance%2C%20neutral%20background%2C%20formal%20military%20photography&width=50&height=50&seq=testimonial001&orientation=squarish" alt="Major Sarah Johnson" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Major Sarah Johnson</h4>
+                            <p>U.S. Air Force, Germany</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-content">The multilingual support and European coverage is exactly what we needed. Finally, a travel service that understands NATO operations across borders.</p>
+                    <div class="testimonial-author">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20military%20officer%20portrait%20in%20uniform%2C%20confident%20and%20trustworthy%20appearance%2C%20neutral%20background%2C%20formal%20military%20photography&width=50&height=50&seq=testimonial002&orientation=squarish" alt="Colonel Hans Mueller" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Colonel Hans Mueller</h4>
+                            <p>German Army, NATO HQ</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-content">Excellent service for family travel. The customer support team helped coordinate our complex itinerary across three countries during my assignment change.</p>
+                    <div class="testimonial-author">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20military%20officer%20portrait%20in%20uniform%2C%20confident%20and%20trustworthy%20appearance%2C%20neutral%20background%2C%20formal%20military%20photography&width=50&height=50&seq=testimonial003&orientation=squarish" alt="Captain Marie Dubois" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Captain Marie Dubois</h4>
+                            <p>French Navy, Norfolk</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="partners-section">
+                <h3 style="margin-bottom: 2rem; color: #374151;">Trusted Airline Partners</h3>
+                <div class="partners-carousel">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="ri-plane-fill" style="font-size: 2rem; color: #0033A0;"></i>
+                        <span style="font-weight: 600;">American Airlines</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="ri-plane-fill" style="font-size: 2rem; color: #0033A0;"></i>
+                        <span style="font-weight: 600;">Lufthansa</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="ri-plane-fill" style="font-size: 2rem; color: #0033A0;"></i>
+                        <span style="font-weight: 600;">British Airways</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="ri-plane-fill" style="font-size: 2rem; color: #0033A0;"></i>
+                        <span style="font-weight: 600;">Air France</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Join NATOFares Today</h2>
+                <p class="cta-text">Start saving on your travel with exclusive NATO member discounts. Quick verification and instant access to our global network.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="cta-btn">Sign Up Now</a>
+                    <a href="#" class="cta-btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NATOFares</h3>
+                    <p style="margin-bottom: 1rem; opacity: 0.8;">Exclusive travel services for NATO alliance members since 2024. Expanding from 22 years of trusted U.S. military service.</p>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="ri-shield-star-fill" style="color: white;"></i>
+                        <span style="font-size: 0.875rem;">NATO Verified Platform</span>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Flight Discounts</a></li>
+                        <li><a href="#">Hotel Partners</a></li>
+                        <li><a href="#">Verification Process</a></li>
+                        <li><a href="#">Support Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="ri-phone-line"></i>
+                            +1 (800) NATO-FLY
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="ri-mail-line"></i>
+                            support@natofares.com
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="ri-time-line"></i>
+                            24/7 Support Available
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="ri-twitter-x-fill"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div>
+                    <p>&copy; 2025 NATOFares.com. All rights reserved. | Privacy Policy | Terms of Service</p>
+                </div>
+                <div class="footer-flags">
+                    <img src="https://readdy.ai/api/search-image?query=NATO%20emblem%20official%20logo%20blue%20and%20white%20design&width=30&height=22&seq=footer-nato&orientation=landscape" alt="NATO" class="footer-flag">
+                    <img src="https://readdy.ai/api/search-image?query=United%20States%20flag%20clean%20rectangular%20design&width=30&height=22&seq=footer-us&orientation=landscape" alt="USA" class="footer-flag">
+                    <img src="https://readdy.ai/api/search-image?query=United%20Kingdom%20flag%20clean%20rectangular%20design&width=30&height=22&seq=footer-uk&orientation=landscape" alt="UK" class="footer-flag">
+                    <img src="https://readdy.ai/api/search-image?query=Germany%20flag%20clean%20rectangular%20design&width=30&height=22&seq=footer-de&orientation=landscape" alt="Germany" class="footer-flag">
+                    <img src="https://readdy.ai/api/search-image?query=France%20flag%20clean%20rectangular%20design&width=30&height=22&seq=footer-fr&orientation=landscape" alt="France" class="footer-flag">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+            });
+        });
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const languageOptions = document.querySelectorAll('.language-option');
+            
+            languageOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    languageOptions.forEach(opt => opt.style.borderColor = '#e5e7eb');
+                    this.style.borderColor = '#0033A0';
+                });
+            });
+        });
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const countriesCarousel = document.querySelector('.countries-carousel');
+            
+            let scrollAmount = 0;
+            const scrollStep = 1;
+            const maxScroll = countriesCarousel.scrollWidth - countriesCarousel.clientWidth;
+            
+            function autoScroll() {
+                scrollAmount += scrollStep;
+                if (scrollAmount >= maxScroll) {
+                    scrollAmount = 0;
+                }
+                countriesCarousel.scrollLeft = scrollAmount;
+            }
+            
+            setInterval(autoScroll, 50);
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+   
+</script>
+
+</body>
+</html>
